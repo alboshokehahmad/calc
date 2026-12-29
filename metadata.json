@@ -1,0 +1,6 @@
+{
+  "name": "ماشین حساب",
+  "description": "ماشین حساب ساده، سریع و دقیق با پشتیبانی از اعداد فارسی و انگلیسی، صفحه‌کلید و تاریخچه محاسبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
